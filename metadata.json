@@ -1,0 +1,6 @@
+{
+  "name": "PHIẾU HỌC TẬP TƯƠNG TÁC – ĐỊA LÍ 9",
+  "description": "Phiếu học tập tương tác môn Địa lí 9 (bộ sách Kết nối tri thức với cuộc sống) phục vụ hoạt động hình thành kiến thức Bài 6: Lâm nghiệp và thuỷ sản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
